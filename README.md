@@ -2,6 +2,8 @@
 
 **A scrolling window manager for macOS.**
 
+![Dispose demo](docs/demo.gif)
+
 Dispose lays your windows out side by side on one endless horizontal strip.
 Windows never overlap, opening a new one never squeezes the others, and the
 strip glides left and right to keep the window you're working in on screen.
@@ -23,6 +25,18 @@ written in Swift.
 
 > **Status:** early preview (v0.3). It works day to day on a single display;
 > see the [roadmap](#roadmap) for what's coming.
+
+## How it compares
+
+- **[AeroSpace](https://github.com/nikitabobko/AeroSpace), [Amethyst](https://github.com/ianyh/Amethyst), [yabai](https://github.com/koekeishiya/yabai):**
+  classic tiling. Every window is squeezed into the screen, so opening one more
+  makes all the others smaller. Dispose never resizes your other windows: the
+  strip just gets longer.
+- **[PaperWM.spoon](https://github.com/mogenson/PaperWM.spoon):** the same
+  scrolling idea, built as a Lua script on top of Hammerspoon. Dispose is a
+  single native app with spring animations and no dependencies.
+- Like AeroSpace, Dispose needs no SIP changes and no scripting addition, only
+  the Accessibility permission.
 
 ## Features
 
